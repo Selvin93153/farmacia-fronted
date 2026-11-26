@@ -128,7 +128,7 @@ function crearParametros(filtros: FiltrosAuditoriaEfectivo): URLSearchParams {
   return parametros
 }
 
-// Obtiene los indicadores consolidados del flujo de efectivo.
+// Obtiene Ingresos, Egresos y Flujo Neto  y los muestra en la vista en las tarjetas de colores.
 export async function obtenerResumenAuditoria(
   filtros: FiltrosAuditoriaEfectivo,
 ): Promise<ResumenAuditoriaEfectivo> {
